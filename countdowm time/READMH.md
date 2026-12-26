@@ -1,4 +1,4 @@
-Countdown Timer
+🕗Countdown Timer
 
 Project Description
 
@@ -17,7 +17,6 @@ Features
 - Countdown automatically.
 - Display hours, minutes, and seconds.
 - Show a message when the time is up.
-
 How to Run
 
 1. Download or clone this repository.
