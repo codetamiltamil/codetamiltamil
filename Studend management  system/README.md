@@ -26,9 +26,6 @@ How to Run
 
 python main.py
 
-Author
-
-Divya
 
 Project Type
 
